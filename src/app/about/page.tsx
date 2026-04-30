@@ -37,6 +37,7 @@ export default function AboutPage() {
             className="py-12"
           />
           <div className="px-6 md:px-12 max-w-4xl mx-auto space-y-6">
+            <p>Mario Rodriguez is the principal architect behind MR³ Financial Systems, bringing over two decades of expertise in high-fidelity capital flow engineering. His approach is rooted in the philosophy that financial data should function with the same structural integrity and predictive reliability as aviation systems.</p>
             <p>MR³ Financial Systems Architecture was born from the realization that modern businesses require more than mere accounting; they require structural engineering. We treat your financial ecosystem like an aviation-grade cockpit, ensuring every data point flows with precision.</p>
             <p>Our methodology focuses on systemic resilience. We remove the variability of human error by implementing automated, predictive governance models that align your capital structure with your long-term scalability goals.</p>
           </div>
