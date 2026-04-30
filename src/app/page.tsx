@@ -165,8 +165,8 @@ export default function LandingPage() {
       background={{
         variant: "plain"}}
       title="Get Your Architectural Blueprint"
-      description="Get monthly insights on structural finance resilience."
-      tag="Newsletter"
+      description="Request your complimentary audit to identify the 3 structural gaps stalling your growth."
+      tag="Contact"
     />
   </div>
 
