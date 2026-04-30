@@ -32,6 +32,7 @@ export default function AboutPage() {
           <TextAbout
             title="The Architect Behind MR³ Financial Systems"
             tag="About Us"
+            useInvertedBackground={false}
             className="py-12"
           />
           <div className="px-6 md:px-12 max-w-4xl mx-auto space-y-6">
