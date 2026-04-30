@@ -48,8 +48,8 @@ export default function LandingPage() {
       <MetricSplitMediaAbout
       useInvertedBackground={false}
       title="Framework Depth"
-      description="Deep dive into structural integrity."
-      metrics={[{ value: "24/7", title: "Monitoring" }]}
+      description="Deep dive into structural integrity. The MR³ framework is a proprietary methodology designed to replace traditional, reactive consulting with systemic, aviation-grade architecture. By treating cash flow like an engineered system, we eliminate variability and enable predictive scalability for SMEs across all industries."
+      metrics={[{ value: "24/7", title: "Continuous Monitoring" }, { value: "90-Day", title: "Full System Implementation" }, { value: "5x", title: "Enterprise Scale Factor" }]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=4"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
