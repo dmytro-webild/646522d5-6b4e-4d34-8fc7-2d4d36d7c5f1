@@ -28,61 +28,43 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleFullscreen
       navItems={[
-        {
-          name: "Home",          id: "/"},
-        {
-          name: "Framework",          id: "/mr3-index"},
-        {
-          name: "Services",          id: "/services"},
-        {
-          name: "The Architect",          id: "/about"},
-        {
-          name: "Performance",          id: "/performance"},
+        { name: "Home", id: "/" },
+        { name: "Framework", id: "/mr3-index" },
+        { name: "Services", id: "/services" },
+        { name: "The Architect", id: "/about" },
+        { name: "Performance", id: "/performance" },
       ]}
       brandName="Consulting M&M LLC"
-      button={{
-        text: "Request Structural Audit",        href: "/contact"}}
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
+      button={{ text: "Request Structural Audit", href: "/contact" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroSplit
-      background={{
-        variant: "radial-gradient"}}
+      background={{ variant: "radial-gradient" }}
       title="Build an Indestructible Financial Architecture."
       description="We don't provide 'consulting.' We install Financial Systems Architecture. Deploy the proprietary MR³ Framework to move beyond reactive management and build a business that operates with 'Aviation-Grade' precision."
       buttons={[
-        {
-          text: "Get My MR³ Index Score",          href: "/contact"},
-        {
-          text: "Watch Overview",          href: "/mr3-index"},
+        { text: "Get My MR³ Index Score", href: "/contact" },
+        { text: "Watch Overview", href: "/mr3-index" },
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-man-portrait-1777571636427-992ef8ee.png",          alt: "Client 1"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-woman-portrait-1777571646907-5175bb7c.png",          alt: "Client 2"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-professional-1777571658385-abf64bd0.png",          alt: "Client 3"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-executive-1777571666550-31ea778e.png",          alt: "Client 4"},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/tech-consultant-1777571676467-2dc2bc11.png",          alt: "Client 5"},
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-man-portrait-1777571636427-992ef8ee.png", alt: "Client 1" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-woman-portrait-1777571646907-5175bb7c.png", alt: "Client 2" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-professional-1777571658385-abf64bd0.png", alt: "Client 3" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/business-executive-1777571666550-31ea778e.png", alt: "Client 4" },
+        { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/tech-consultant-1777571676467-2dc2bc11.png", alt: "Client 5" },
       ]}
       avatarText="Trusted by 500+ Financial Leaders"
       marqueeItems={[
-        {
-          type: "text",          text: "Precision Governance"},
-        {
-          type: "text",          text: "Structural Resilience"},
-        {
-          type: "text",          text: "Risk Mitigation"},
-        {
-          type: "text",          text: "Profit Engineering"},
-        {
-          type: "text",          text: "Data Integrity"},
+        { type: "text", text: "Precision Governance" },
+        { type: "text", text: "Structural Resilience" },
+        { type: "text", text: "Risk Mitigation" },
+        { type: "text", text: "Profit Engineering" },
+        { type: "text", text: "Data Integrity" },
       ]}
     />
   </div>
@@ -93,18 +75,9 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       features={[
-        {
-          id: "f1",          title: "Not a Service, a System",          tags: [
-            "Structural"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=1",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
-        {
-          id: "f2",          title: "Predictive vs. Reactive",          tags: [
-            "AI-Governed"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=2",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
-        {
-          id: "f3",          title: "Systemic Independence",          tags: [
-            "Autonomy"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=1",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
+        { id: "f1", title: "Not a Service, a System", tags: ["Structural"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=1", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "f2", title: "Predictive vs. Reactive", tags: ["AI-Governed"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=2", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "f3", title: "Systemic Independence", tags: ["Autonomy"], imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=1", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
       ]}
       title="Future-Proof Your Financial Architecture"
       description="Statistically, 82% of business failures are linked to poor cash flow management and structural governance gaps. Traditional consulting offers advice, but advice is not a system."
@@ -119,26 +92,15 @@ export default function LandingPage() {
       title="Client Proof"
       description="Proven results from industry leaders. Proudly advised by Mario Rodriguez."
       kpiItems={[
-        {
-          value: "40%",          label: "Growth Rate"},
-        {
-          value: "12m",          label: "Retention"},
-        {
-          value: "5.0",          label: "Rating"},
+        { value: "40%", label: "Growth Rate" },
+        { value: "12m", label: "Retention" },
+        { value: "5.0", label: "Rating" },
       ]}
       testimonials={[
-        {
-          id: "t1",          name: "Jane Doe",          role: "CEO",          company: "Tech Corp",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571606732-6e17b04b.png?_wi=1",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
-        {
-          id: "t2",          name: "John Smith",          role: "CFO",          company: "Build Inc",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=3",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
-        {
-          id: "t3",          name: "Alan Ray",          role: "Founder",          company: "Data Flow",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=2",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
-        {
-          id: "t4",          name: "Sara Lee",          role: "COO",          company: "Design Co",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=2",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
+        { id: "t1", name: "Jane Doe", role: "CEO", company: "Tech Corp", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571606732-6e17b04b.png?_wi=1", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "t2", name: "John Smith", role: "CFO", company: "Build Inc", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=3", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "t3", name: "Alan Ray", role: "Founder", company: "Data Flow", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=2", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "t4", name: "Sara Lee", role: "COO", company: "Design Co", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=2", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
       ]}
     />
   </div>
@@ -149,12 +111,9 @@ export default function LandingPage() {
       title="Architecture Benchmarks"
       tag="Performance Metrics"
       metrics={[
-        {
-          id: "mb1",          value: "99.9%",          description: "System Uptime"},
-        {
-          id: "mb2",          value: "100%",          description: "Compliance Rating"},
-        {
-          id: "mb3",          value: "5x",          description: "Scale Factor"},
+        { id: "mb1", value: "99.9%", description: "System Uptime" },
+        { id: "mb2", value: "100%", description: "Compliance Rating" },
+        { id: "mb3", value: "5x", description: "Scale Factor" },
       ]}
     />
   </div>
@@ -162,8 +121,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactCenter
       useInvertedBackground={false}
-      background={{
-        variant: "plain"}}
+      background={{ variant: "plain" }}
       title="Get Your Architectural Blueprint"
       description="Request your complimentary audit to identify the 3 structural gaps stalling your growth."
       tag="Contact"
@@ -174,6 +132,7 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterCard
       logoText="Consulting M&M LLC"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
       copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure."
     />
   </div>
