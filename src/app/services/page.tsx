@@ -39,6 +39,7 @@ export default function ServicesPage() {
                 { id: "s3", title: "Resilience Scaling", description: "Engineering business systems that sustain rapid growth and volatility.", tag: "Scale" }
             ]}
             textboxLayout="split"
+            useInvertedBackground={false}
           />
         </div>
         <div id="footer" data-section="footer">
