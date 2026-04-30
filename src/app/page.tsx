@@ -164,7 +164,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{
         variant: "plain"}}
-      title="Join the Architecture Newsletter"
+      title="Get Your Architectural Blueprint"
       description="Get monthly insights on structural finance resilience."
       tag="Newsletter"
     />
