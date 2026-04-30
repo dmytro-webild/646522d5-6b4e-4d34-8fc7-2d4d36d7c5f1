@@ -117,7 +117,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       title="Client Proof"
-      description="Proven results from industry leaders."
+      description="Proven results from industry leaders. Proudly advised by Mario Rodriguez."
       kpiItems={[
         {
           value: "40%",          label: "Growth Rate"},
