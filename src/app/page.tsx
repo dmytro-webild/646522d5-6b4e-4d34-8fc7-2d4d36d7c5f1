@@ -89,7 +89,7 @@ export default function LandingPage() {
       animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={false}
-      title="Client Proof"
+      title="Leader Testimonials"
       description="Proven results from industry leaders. Proudly advised by Mario Rodriguez."
       kpiItems={[
         { value: "40%", label: "Growth Rate" },
@@ -97,10 +97,10 @@ export default function LandingPage() {
         { value: "5.0", label: "Rating" },
       ]}
       testimonials={[
-        { id: "t1", name: "Jane Doe", role: "CEO", company: "Tech Corp", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571606732-6e17b04b.png?_wi=1", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
-        { id: "t2", name: "John Smith", role: "CFO", company: "Build Inc", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=3", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
-        { id: "t3", name: "Alan Ray", role: "Founder", company: "Data Flow", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=2", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
-        { id: "t4", name: "Sara Lee", role: "COO", company: "Design Co", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=2", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "t1", name: "Jane Doe", role: "CEO", company: "Tech Corp (40% ROI generated via MR³ system)", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571606732-6e17b04b.png?_wi=1", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "t2", name: "John Smith", role: "CFO", company: "Build Inc (Achieved full structural automation in 90 days)", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=3", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "t3", name: "Alan Ray", role: "Founder", company: "Data Flow (Reduced operational risk by 60%)", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=2", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
+        { id: "t4", name: "Sara Lee", role: "COO", company: "Design Co (Standardized global financial reporting)", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=2", imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v" },
       ]}
     />
   </div>
