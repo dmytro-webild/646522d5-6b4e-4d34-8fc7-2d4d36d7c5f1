@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import { BrainCircuit } from "lucide-react";
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FeatureCardTwentyThree from '@/components/sections/feature/FeatureCardTwentyThree';
 import FooterCard from '@/components/sections/footer/FooterCard';
@@ -9,6 +10,7 @@ import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricCardFourteen from '@/components/sections/metrics/MetricCardFourteen';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
+import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 
 export default function LandingPage() {
   return (
@@ -65,6 +67,18 @@ export default function LandingPage() {
         { type: "text", text: "Profit Engineering" },
         { type: "text", text: "Data Integrity" },
       ]}
+    />
+  </div>
+
+  <div id="testimonial-about" data-section="testimonial-about">
+    <TestimonialAboutCard
+      tag="Our Methodology"
+      title="Engineered for Success"
+      description="Our framework is based on precision, structural integrity, and long-term systemic stability."
+      subdescription="We transform disorganized capital flows into optimized, predictable financial engines."
+      icon={BrainCircuit}
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=2"
+      useInvertedBackground={false}
     />
   </div>
 
