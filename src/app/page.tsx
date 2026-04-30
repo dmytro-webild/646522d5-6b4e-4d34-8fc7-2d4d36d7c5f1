@@ -49,7 +49,7 @@ export default function LandingPage() {
       <HeroSplit
       background={{
         variant: "radial-gradient"}}
-      title="From Financial Fragility to Structural Indestructibility."
+      title="Build an Indestructible Financial Architecture."
       description="We don't provide 'consulting.' We install Financial Systems Architecture. Deploy the proprietary MR³ Framework to move beyond reactive management and build a business that operates with 'Aviation-Grade' precision."
       buttons={[
         {
