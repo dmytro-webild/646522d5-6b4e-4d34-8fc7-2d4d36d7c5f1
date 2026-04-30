@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import SplitAbout from '@/components/sections/about/SplitAbout';
+import TextAbout from '@/components/sections/about/TextAbout';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import FooterCard from '@/components/sections/footer/FooterCard';
 
@@ -28,20 +28,18 @@ export default function AboutPage() {
             button={{ text: "Request Structural Audit", href: "/contact" }}
           />
         </div>
-        <div id="about" data-section="about">
-          <SplitAbout
+        <div id="about" data-section="about" className="py-24">
+          <TextAbout
             title="The Architect Behind MR³ Financial Systems"
             tag="About Us"
-            description="Mario Rodriguez is the principal architect behind MR³ Financial Systems, bringing over two decades of expertise in high-fidelity capital flow engineering. His approach is rooted in the philosophy that financial data should function with the same structural integrity and predictive reliability as aviation systems."
-            bulletPoints={[
-                { title: "Systemic Integrity", description: "Financial data treated with aviation-grade precision." },
-                { title: "Predictive Governance", description: "Automated models to replace human error." },
-                { title: "Structural Resilience", description: "Systems engineered for long-term scalability." }
-            ]}
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png"
             useInvertedBackground={false}
-            textboxLayout="split-description"
+            className="py-12"
           />
+          <div className="px-6 md:px-12 max-w-4xl mx-auto space-y-6">
+            <p>Mario Rodriguez is the principal architect behind MR³ Financial Systems, bringing over two decades of expertise in high-fidelity capital flow engineering. His approach is rooted in the philosophy that financial data should function with the same structural integrity and predictive reliability as aviation systems.</p>
+            <p>MR³ Financial Systems Architecture was born from the realization that modern businesses require more than mere accounting; they require structural engineering. We treat your financial ecosystem like an aviation-grade cockpit, ensuring every data point flows with precision.</p>
+            <p>Our methodology focuses on systemic resilience. We remove the variability of human error by implementing automated, predictive governance models that align your capital structure with your long-term scalability goals.</p>
+          </div>
         </div>
         <div id="footer" data-section="footer">
           <FooterCard logoText="Consulting M&M LLC" />
