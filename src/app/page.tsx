@@ -74,7 +74,7 @@ export default function LandingPage() {
           href: "/mr3-index",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -136,7 +136,7 @@ export default function LandingPage() {
           tags: [
             "Structural",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=1",
           imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v",
         },
         {
@@ -145,7 +145,7 @@ export default function LandingPage() {
           tags: [
             "AI-Governed",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=2",
           imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v",
         },
         {
@@ -154,7 +154,7 @@ export default function LandingPage() {
           tags: [
             "Autonomy",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=1",
           imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v",
         },
       ]}
@@ -191,7 +191,7 @@ export default function LandingPage() {
           role: "CEO",
           company: "Tech Corp",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571606732-6e17b04b.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571606732-6e17b04b.png?_wi=1",
           imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v",
         },
         {
@@ -200,7 +200,7 @@ export default function LandingPage() {
           role: "CFO",
           company: "Build Inc",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571575119-7aaf3941.png?_wi=3",
           imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v",
         },
         {
@@ -209,7 +209,7 @@ export default function LandingPage() {
           role: "Founder",
           company: "Data Flow",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=2",
           imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v",
         },
         {
@@ -218,7 +218,7 @@ export default function LandingPage() {
           role: "COO",
           company: "Design Co",
           rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-hyper-realistic-close-up-view-of-a-hig-1777571597319-f0b31559.png?_wi=2",
           imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v",
         },
       ]}
