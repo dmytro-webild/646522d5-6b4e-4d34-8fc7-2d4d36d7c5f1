@@ -24,7 +24,6 @@ export default function PricingPage() {
         <NavbarStyleFullscreen
           navItems={[{ name: "Home", id: "/" }, { name: "Framework", id: "/mr3-index" }, { name: "Pricing", id: "/pricing" }, { name: "The Architect", id: "/about" }, { name: "Contact", id: "/contact" }]}
           brandName="Consulting M&M LLC"
-          logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
           button={{ text: "Request Structural Audit", href: "/contact" }}
         />
         
@@ -50,7 +49,7 @@ export default function PricingPage() {
             ]}
         />
 
-        <FooterCard logoText="Consulting M&M LLC" logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png" copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure." />
+        <FooterCard logoText="Consulting M&M LLC" copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure." />
       </ReactLenis>
     </ThemeProvider>
   );

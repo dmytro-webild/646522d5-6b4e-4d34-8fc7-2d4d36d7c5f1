@@ -32,7 +32,6 @@ export default function LandingPage() {
         { name: "Performance", id: "/performance" },
       ]}
       brandName="Consulting M&M LLC"
-      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
       button={{ text: "Request Structural Audit", href: "/contact" }}
     />
   </div>
@@ -65,7 +64,6 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterCard
       logoText="Consulting M&M LLC"
-      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
       copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure."
     />
   </div>

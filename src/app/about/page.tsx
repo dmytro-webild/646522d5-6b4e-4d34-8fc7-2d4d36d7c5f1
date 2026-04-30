@@ -25,7 +25,6 @@ export default function AboutPage() {
           <NavbarStyleFullscreen
             navItems={[{ name: "Home", id: "/" }, { name: "Framework", id: "/mr3-index" }, { name: "Services", id: "/services" }, { name: "The Architect", id: "/about" }, { name: "Performance", id: "/performance" }]}
             brandName="Consulting M&M LLC"
-            logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
             button={{ text: "Request Structural Audit", href: "/contact" }}
           />
         </div>
@@ -43,7 +42,7 @@ export default function AboutPage() {
           </div>
         </div>
         <div id="footer" data-section="footer">
-          <FooterCard logoText="Consulting M&M LLC" logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png" />
+          <FooterCard logoText="Consulting M&M LLC" />
         </div>
       </ReactLenis>
     </ThemeProvider>
