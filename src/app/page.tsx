@@ -106,7 +106,7 @@ export default function LandingPage() {
             "Autonomy"],
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=1",          imageAlt: "A hyper-realistic close-up view of a high-tech financial cockpit dashboard, featuring glowing data v"},
       ]}
-      title="The Cost of Stagnation"
+      title="Future-Proof Your Financial Architecture"
       description="Statistically, 82% of business failures are linked to poor cash flow management and structural governance gaps. Traditional consulting offers advice, but advice is not a system."
     />
   </div>
