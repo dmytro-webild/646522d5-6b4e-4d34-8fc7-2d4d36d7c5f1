@@ -167,6 +167,7 @@ export default function LandingPage() {
       title="Get Your Architectural Blueprint"
       description="Request your complimentary audit to identify the 3 structural gaps stalling your growth."
       tag="Contact"
+      buttonText="Start My Audit"
     />
   </div>
 
