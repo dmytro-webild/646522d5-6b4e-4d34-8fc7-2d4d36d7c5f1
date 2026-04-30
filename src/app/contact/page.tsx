@@ -33,6 +33,7 @@ export default function ContactPage() {
             tag="Contact the Architect"
             background={{ variant: "radial-gradient" }}
             buttonText="Submit Project Inquiry"
+            useInvertedBackground={false}
         />
 
         <FooterCard logoText="Consulting M&M LLC" copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure." />
