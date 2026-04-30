@@ -2,12 +2,11 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import FooterCard from '@/components/sections/footer/FooterCard';
-import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
+import TextAbout from '@/components/sections/about/TextAbout';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
-import TeamCardTwo from '@/components/sections/team/TeamCardTwo';
+import FooterCard from '@/components/sections/footer/FooterCard';
 
-export default function LandingPage() {
+export default function AboutPage() {
   return (
     <ThemeProvider
         defaultButtonVariant="icon-arrow"
@@ -22,81 +21,27 @@ export default function LandingPage() {
         headingFontWeight="normal"
     >
       <ReactLenis root>
-  <div id="nav" data-section="nav">
-      <NavbarStyleFullscreen
-      navItems={[
-        {
-          name: "Home",
-          id: "/",
-        },
-        {
-          name: "Framework",
-          id: "/mr3-index",
-        },
-        {
-          name: "Services",
-          id: "/services",
-        },
-        {
-          name: "The Architect",
-          id: "/about",
-        },
-        {
-          name: "Performance",
-          id: "/performance",
-        },
-      ]}
-      brandName="Consulting M&M LLC"
-      button={{
-        text: "Request Structural Audit",
-        href: "/contact",
-      }}
-    />
-  </div>
-
-  <div id="the-architect" data-section="the-architect">
-      <TeamCardTwo
-      animationType="slide-up"
-      textboxLayout="split"
-      gridVariant="uniform-all-items-equal"
-      useInvertedBackground={true}
-      members={[
-        {
-          id: "m1",
-          name: "Mario Rodríguez Aguilera",
-          role: "Chief Architect",
-          description: "Expert in Financial Systems Architecture with deep experience in high-stakes sectors like aviation.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/uploaded-1777572622020-yg2ho1f7.jpg",
-        },
-      ]}
-      title="Mario Rodríguez Aguilera"
-      description="Chief Architect & Founder with over 20 years of experience in high-stakes sectors like aviation and telecommunications."
-    />
-  </div>
-
-  <div id="about" data-section="about">
-      <MetricSplitMediaAbout
-      useInvertedBackground={false}
-      title="Mission Driven"
-      description="Building sustainable systems."
-      metrics={[
-        {
-          value: "20+",
-          title: "Years Exp",
-        },
-      ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/uploaded-1777572622020-pc2b3ad7.jpg"
-      mediaAnimation="slide-up"
-      metricsAnimation="slide-up"
-    />
-  </div>
-
-  <div id="footer" data-section="footer">
-      <FooterCard
-      logoText="Consulting M&M LLC"
-      copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure."
-    />
-  </div>
+        <div id="nav" data-section="nav">
+          <NavbarStyleFullscreen
+            navItems={[{ name: "Home", id: "/" }, { name: "Framework", id: "/mr3-index" }, { name: "Services", id: "/services" }, { name: "The Architect", id: "/about" }, { name: "Performance", id: "/performance" }]}
+            brandName="Consulting M&M LLC"
+            button={{ text: "Request Structural Audit", href: "/contact" }}
+          />
+        </div>
+        <div id="about" data-section="about" className="py-24">
+          <TextAbout
+            title="The Architect Behind MR³ Financial Systems"
+            tag="About Us"
+            className="py-12"
+          />
+          <div className="px-6 md:px-12 max-w-4xl mx-auto space-y-6">
+            <p>MR³ Financial Systems Architecture was born from the realization that modern businesses require more than mere accounting; they require structural engineering. We treat your financial ecosystem like an aviation-grade cockpit, ensuring every data point flows with precision.</p>
+            <p>Our methodology focuses on systemic resilience. We remove the variability of human error by implementing automated, predictive governance models that align your capital structure with your long-term scalability goals.</p>
+          </div>
+        </div>
+        <div id="footer" data-section="footer">
+          <FooterCard logoText="Consulting M&M LLC" />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );
