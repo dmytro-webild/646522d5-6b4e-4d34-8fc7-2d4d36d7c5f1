@@ -66,7 +66,7 @@ export default function LandingPage() {
           name: "Mario Rodríguez Aguilera",
           role: "Chief Architect",
           description: "Expert in Financial Systems Architecture with deep experience in high-stakes sectors like aviation.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=3",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/uploaded-1777572622020-yg2ho1f7.jpg",
         },
       ]}
       title="Mario Rodríguez Aguilera"
@@ -85,7 +85,7 @@ export default function LandingPage() {
           title: "Years Exp",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/a-professional-portrait-of-an-executive--1777571583400-6adaa3ff.png?_wi=4"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/uploaded-1777572622020-pc2b3ad7.jpg"
       mediaAnimation="slide-up"
       metricsAnimation="slide-up"
     />
