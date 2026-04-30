@@ -25,32 +25,15 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleFullscreen
       navItems={[
-        {
-          name: "Home",
-          id: "/",
-        },
-        {
-          name: "Framework",
-          id: "/mr3-index",
-        },
-        {
-          name: "Services",
-          id: "/services",
-        },
-        {
-          name: "The Architect",
-          id: "/about",
-        },
-        {
-          name: "Performance",
-          id: "/performance",
-        },
+        { name: "Home", id: "/" },
+        { name: "Framework", id: "/mr3-index" },
+        { name: "Services", id: "/services" },
+        { name: "The Architect", id: "/about" },
+        { name: "Performance", id: "/performance" },
       ]}
       brandName="Consulting M&M LLC"
-      button={{
-        text: "Request Structural Audit",
-        href: "/contact",
-      }}
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
+      button={{ text: "Request Structural Audit", href: "/contact" }}
     />
   </div>
 
@@ -61,21 +44,9 @@ export default function LandingPage() {
       gridVariant="bento-grid"
       useInvertedBackground={false}
       metrics={[
-        {
-          id: "met1",
-          value: "30%",
-          description: "Average Net Profit Improvement",
-        },
-        {
-          id: "met2",
-          value: "25%",
-          description: "Reduction in Operational Inefficiencies",
-        },
-        {
-          id: "met3",
-          value: "90%",
-          description: "Target Budgetary Planning Accuracy",
-        },
+        { id: "met1", value: "30%", description: "Average Net Profit Improvement" },
+        { id: "met2", value: "25%", description: "Reduction in Operational Inefficiencies" },
+        { id: "met3", value: "90%", description: "Target Budgetary Planning Accuracy" },
       ]}
       title="System Performance"
       description="Standardized outcomes achieved through the implementation of our proprietary systems."
@@ -87,19 +58,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Global Impact"
       tag="Performance"
-      metrics={[
-        {
-          id: "gi1",
-          value: "1B+",
-          description: "Assets Under Management",
-        },
-      ]}
+      metrics={[{ id: "gi1", value: "1B+", description: "Assets Under Management" }]}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterCard
       logoText="Consulting M&M LLC"
+      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
       copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure."
     />
   </div>

@@ -24,6 +24,7 @@ export default function PricingPage() {
         <NavbarStyleFullscreen
           navItems={[{ name: "Home", id: "/" }, { name: "Framework", id: "/mr3-index" }, { name: "Pricing", id: "/pricing" }, { name: "The Architect", id: "/about" }, { name: "Contact", id: "/contact" }]}
           brandName="Consulting M&M LLC"
+          logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png"
           button={{ text: "Request Structural Audit", href: "/contact" }}
         />
         
@@ -35,21 +36,21 @@ export default function PricingPage() {
             animationType="slide-up"
             plans={[
                 {
-                    id: "p1",                    name: "Diagnostic",                    price: "$2,500",                    features: ["Structural Gap Analysis", "Governance Audit", "Risk Mapping", "Executive Roadmap Report"],
+                    id: "p1", name: "Diagnostic", price: "$2,500", features: ["Structural Gap Analysis", "Governance Audit", "Risk Mapping", "Executive Roadmap Report"],
                     buttons: [{ text: "Start Audit", href: "/contact" }]
                 },
                 {
-                    id: "p2",                    name: "Architectural",                    price: "$12,000",                    features: ["Full MR³ Framework Setup", "Automated Reporting", "Workflow Automation", "Governance Protocol", "Continuous Monitoring"],
+                    id: "p2", name: "Architectural", price: "$12,000", features: ["Full MR³ Framework Setup", "Automated Reporting", "Workflow Automation", "Governance Protocol", "Continuous Monitoring"],
                     buttons: [{ text: "Select Plan", href: "/contact" }]
                 },
                 {
-                    id: "p3",                    name: "Systems Scale",                    price: "Custom",                    features: ["Full Enterprise Integration", "Aviation-Grade Governance", "Dedicated System Engineer", "24/7 System Optimization", "Predictive AI Modeling"],
+                    id: "p3", name: "Systems Scale", price: "Custom", features: ["Full Enterprise Integration", "Aviation-Grade Governance", "Dedicated System Engineer", "24/7 System Optimization", "Predictive AI Modeling"],
                     buttons: [{ text: "Inquire", href: "/contact" }]
                 }
             ]}
         />
 
-        <FooterCard logoText="Consulting M&M LLC" copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure." />
+        <FooterCard logoText="Consulting M&M LLC" logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D5Ddw1UV49HfUDtfnYyARfprBa/consulting-mm-logo-1777571700000-logo.png" copyrightText="© 2025 Consulting M&M LLC. All diagnostic data is encrypted and secure." />
       </ReactLenis>
     </ThemeProvider>
   );
